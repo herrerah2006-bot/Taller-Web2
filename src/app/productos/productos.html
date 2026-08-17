@@ -1,0 +1,13 @@
+<div class="productos-container">
+  <h2>Nuestros Productos</h2>
+  
+  <div class="galeria">
+    @for (prod of productos; track prod.id) {
+      <div class="card">
+        <img [src]="prod.image" [alt]="prod.title">
+        <h3>{{ prod.title }}</h3>
+        <p class="precio">${{ prod.price }}</p>
+      </div>
+    }
+  </div>
+</div>
